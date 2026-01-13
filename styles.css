@@ -1,0 +1,214 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url("Screenshot 2026-01-10 082249.png");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+/*Nav Bar*/
+.container{
+    display: inline-block;
+    position: fixed;
+    top: 10px;
+    margin-left: 10px;
+    padding: 0%;
+
+}
+.container .container1{
+    display: none;
+    background-color: lightgray;
+    position: absolute;
+    border-radius: 10px;
+
+}
+.container:hover .container1{
+    display: block;
+}
+.container1 a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    padding: 10px 15px;
+        transition: all 0.3s ease;
+}
+.container1 a:hover{
+    background-color: gray;
+    color: white;
+}
+.container i{
+    font-size: 40px;
+    color: rgb(246, 11, 11);
+    padding: 0px;
+    cursor: pointer;
+    margin-left: 10px;
+    position: fixed;
+    margin-top: 10px;
+}
+/*Content.............................*/
+.content{
+    width: 1200px;
+    margin: auto;
+    color: rgb(240, 236, 236);
+    text-align: center;
+    padding-top: 300px;
+}
+.content h1{
+    font-size: 50px;
+    font-family: "Times New Roman", Times, serif;
+    margin-bottom: 20px;
+}
+.content p{
+    font-size: 20px;
+    font-family: "Times New Roman", Times, serif;
+    margin-bottom: 40px;
+}
+.btn{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 30px;
+    font-size: 25px;
+    font-family: "Times New Roman", Times, serif;
+    border-radius: 25px;
+    transition: all 0.5s ease;
+}
+.btn:hover{
+    background: orangered;
+    border: 2px solid orangered;
+}
+/*HTML Section.............................*/
+#html{
+    width: 1200px;
+    margin: auto;
+    color: rgb(33, 30, 30);
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+#html h2{
+    font-size: 40px;
+    font-family: "Times New Roman", Times, serif;
+    margin-bottom: 20px;
+}
+#html p{
+    font-size: 20px;
+    font-family: "Times New Roman", Times, serif;
+    margin-bottom: 40px;
+}
+/*Content Box.............................*/
+.content-box{
+    background:linear-gradient(132deg, white 20%, grey 80%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 0px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-top: 0px;
+}
+/*PLM and MLP Boxes.............................*/
+.plmmlp{
+    display: flex;
+    gap: 20px;
+}
+.plm, .mlp{
+    flex: 1;
+    background-color: lightgray;
+    height: 200px;
+    border-radius: 10px;
+    padding: 20px;
+}
+.mlp:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    transform: translateY(-10px);
+}
+.plm:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    transform: translateY(-10px);
+}
+/*Advantages List...............................*/
+.plm ul li{
+    list-style: none;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    padding: 10px 0px;
+    color: darkgreen;
+    background-color: lightgray;
+}
+/*Disadvantages List...............................*/
+.mlp ul li{
+    list-style: none;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    padding: 10px 0px;
+    color: darkgreen;
+}
+
+
+
+
+
+/*Reference list and table....................*/
+.lists, .table, .types{
+    background-color: lightgray;
+    width: 800px;
+    height: 280px;
+    margin-top: 50px;
+}
+.reference{
+    display: flex;
+    gap :10px;
+    background: linear-gradient(132deg, white 20%, grey 80%);
+    justify-content: center;
+    padding: 20px;
+}
+
+
+/*CSS Section.............................*/
+#css{
+        background: linear-gradient(132deg, white 20%, grey 80%);
+
+}
+.lists:hover, .table:hover, .types:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    transform: translateY(-10px);
+}
+.lists ul li{
+    list-style: none;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    padding: 10px 0px;
+    color: darkgreen;
+    padding: 20px;
+}
+.table ul li{
+    list-style: none;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    padding: 10px 0px;
+    color: darkgreen;
+    padding: 20px;
+}
+.types ul li{
+    list-style: none;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    padding: 10px 0px;
+    color: darkgreen;
+    padding: 20px;
+}
+
+/*photo credit.............................*/
+.typess{
+    background-color: lightgray;
+    width: 400px;
+    height: 250px;
+}
